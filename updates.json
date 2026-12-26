@@ -1,7 +1,7 @@
 {
   "app": {
     "version": "1.0.1",
-    "notes": "测试升级：发现新版本 v1.0.1",
-    "download_url": "https://github.com/cineloom365/hanproof-offline/releases/latest"
+    "notes": "演练版本 v1.0.1：验证独立公开仓库 GitHub Releases 更新检测与跳转下载。",
+    "download_url": "https://github.com/cineloom365/test-upload/releases/latest"
   }
 }
